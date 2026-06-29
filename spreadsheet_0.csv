@@ -1,0 +1,9 @@
+
+---
+
+# 3️⃣ spreadsheet_0.csv
+
+Header:
+
+```csv
+shipment_identifier,origin_warehouse,destination_store,driver_identifier
